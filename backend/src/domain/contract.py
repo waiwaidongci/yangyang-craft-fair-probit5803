@@ -8,7 +8,14 @@ METHOD = 'Probit 二元分类'
 TEAM = '微桥手作周市的展商候补岗'
 WORKFLOW = '候补名额按展商确认间隔和此前摆摊记录调整。全量电话确认容易占满开市前的排班，靠固定天数会漏掉尚未确认且需搬运的摊位。'
 DOWNSTREAM = '把候补叫号概率、保留时段与需要人工核实的展台交接给排位岗。'
+MARKET_WORKFLOW = (
+    '开市前按各摊卸货时段和工时，用往届同场记录联算各摊补位的概率，'
+    '在已开工的班守原区、未开工的班只调区且总工时不变的前提下，'
+    '寻找各区全程够人概率最高的排法；低于九成保留原排班并报缺口。'
+    '确认与开工按登记先后处理，同一份确认重试不重复调班。'
+)
 RESOURCE = 'maker-booth-history'
+MARKET_RESOURCE = 'market-days'
 SAMPLE_FILE = 'craft-standby-s14.csv'
 MIN_ROWS = 35
 
